@@ -1,0 +1,12 @@
+[
+    {
+        "amount": 200.0,
+        "category": "Study",
+        "date": "2025-07-31"
+    },
+    {
+        "amount": 200.0,
+        "category": "Books",
+        "date": "2025-07-31"
+    }
+]
